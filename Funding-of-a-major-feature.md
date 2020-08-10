@@ -10,5 +10,6 @@ The actual deliverables are:
 The first pledges are already in: 
 - 750 € by [Bendoo](https://www.bendoo.nl/)
 - 250 € by Benni Mack
+- 50 € by Tomas Norre
 
 If you are interested in supporting this development sprint, please contact me via the TYPO3 Slack or [by mail](mailto:francois.suter@ideative.ch).
