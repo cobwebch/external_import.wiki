@@ -8,7 +8,7 @@ The actual deliverables are:
 * sample image import functions (this is so variable that not all cases can be covered, but the sample functions will provide a solid base for developing one's own)
 
 The first pledges are already in: 
-- 750 € by [Bendoo](https://www.bendoo.nl/)
+- 750 € by [BENDOO](https://www.bendoo.nl/)
 - 250 € by Benni Mack
 - 50 € by Tomas Norre
 
