@@ -7,6 +7,6 @@ The actual deliverables are:
 * the possibility to handle 1-to-many relations in a normalized import structure (currently External Import handles each row of imported data separately and thus can handle only denormalized input sources)
 * sample image import functions (this is so variable that not all cases can be covered, but the sample functions will provide a solid base for developing one's own)
 
-There's already a first pledge of 750 €.
+There's already a first pledge of 750 € by [Bendoo](https://www.bendoo.nl/).
 
-If you are interesting in supporting this development sprint, please contact me via the TYPO3 Slack or [by mail](mailto:francois.suter@ideative.ch).
+If you are interested in supporting this development sprint, please contact me via the TYPO3 Slack or [by mail](mailto:francois.suter@ideative.ch).
