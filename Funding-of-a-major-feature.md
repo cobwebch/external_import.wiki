@@ -7,7 +7,8 @@ The actual deliverables are:
 * the possibility to handle 1-to-many relations in a normalized import structure (currently External Import handles each row of imported data separately and thus can handle only denormalized input sources)
 * sample image import functions (this is so variable that not all cases can be covered, but the sample functions will provide a solid base for developing one's own)
 
-The first pledges are already in: 
+The first pledges are already in:
+- 1200 € by [Idéative](https://www.ideative.ch/)
 - 750 € by [BENDOO](https://www.bendoo.nl/)
 - 250 € by Benni Mack
 - 50 € by Tomas Norre
