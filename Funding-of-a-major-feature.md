@@ -11,6 +11,7 @@ The first pledges are already in:
 - 1200 € by [Idéative](https://www.ideative.ch/)
 - 750 € by [BENDOO](https://www.bendoo.nl/)
 - 250 € by Benni Mack
+- 250 € by [mehrwert](https://www.mehrwert.de/)
 - 50 € by Tomas Norre
 
 If you are interested in supporting this development sprint, please contact me via the TYPO3 Slack or [by mail](mailto:francois.suter@ideative.ch).
